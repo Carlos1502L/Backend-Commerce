@@ -20,7 +20,7 @@ La aplicación cuenta con:
 
 ## 2. Justificación
 
-Este proyecto fue desarrollado como parte de un **trabajo académico universitario**, donde se nos asignó construir una API REST con autenticación JWT utilizando Spring Boot. Aprovechamos los conocimientos adquiridos en este curso sobre Spring Security, JWT, y buenas prácticas de desarrollo backend para completar y mejorar el proyecto base, agregando funcionalidades adicionales como:
+Se realizo este proyecto en lugar del proyecto Rapido Courier, debido a que el docente menciono que podiamos hacer un proyecto aparte que no sea util, por lo qie se realizo en proyecto de una Tienda o Commerce, ya que lo necesitabamos terminar para un trabajo pendiende de un curso de la universidad, donde aprovechamos los conocimientos adquiridos en este curso sobre Spring Security, JWT, y buenas prácticas de desarrollo backend para completar y mejorar el proyecto base, agregando funcionalidades adicionales como:
 
 - Sistema de roles (ADMIN, OPERADOR, CLIENTE)
 - Gestión completa de órdenes de compra
